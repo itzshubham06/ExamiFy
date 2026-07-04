@@ -1,0 +1,51 @@
+:root {
+  /* Common Core Colors (Brand Constants) */
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --primary-light: #818cf8;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --secondary: #06b6d4;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Default Theme (Dark Mode) */
+:root, [data-theme='dark'] {
+  --background: #090d16;
+  --surface: #131929;
+  --surface-hover: #1e263d;
+  --text: #f8fafc;
+  --text-light: #94a3b8;
+  --text-muted: #94a3b8;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.15);
+  --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 20px 40px -15px rgba(99, 102, 241, 0.25);
+  --input-bg: #141b2d;
+  --input-border: rgba(255, 255, 255, 0.1);
+  --card-glow: rgba(99, 102, 241, 0.15);
+  --hover-bg: rgba(255, 255, 255, 0.05);
+}
+
+/* Light Theme Mode */
+[data-theme='light'] {
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-hover: #f1f5f9;
+  --text: #0f172a;
+  --text-light: #475569;
+  --text-muted: #64748b;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-hover: rgba(0, 0, 0, 0.15);
+  --shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06), 0 4px 6px -1px rgba(15, 23, 42, 0.04);
+  --shadow-hover: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 10px 10px -5px rgba(15, 23, 42, 0.04);
+  --input-bg: #f5f7fb;
+  --input-border: rgba(0, 0, 0, 0.1);
+  --card-glow: rgba(79, 70, 229, 0.05);
+  --hover-bg: rgba(0, 0, 0, 0.04);
+}

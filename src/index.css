@@ -1,13 +1,209 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset & Base variables */
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #6366f1;
+  --secondary: #06b6d4;
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --background: #090d16;
+  --surface: #131929;
+  --surface-hover: #1e263d;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.15);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.15);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+input,
+select,
+textarea {
+  outline: none;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-hover);
+  border-radius: var(--radius-sm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Global Premium Dark Theme Skin Override */
+.home, 
+.login-page, 
+.admin-page, 
+.dashboard-page, 
+.exam-page, 
+.history-page, 
+.statistics-page, 
+.student-results-page, 
+.exam-management-page, 
+.assign-questions-page, 
+.instructions-page,
+.review-page,
+.result-page,
+.admin-container,
+.main-content {
+  background: var(--background) !important;
+  color: var(--text) !important;
+}
+
+/* Cards, Tables, Forms, Lists, Sidebar & Modal Overrides */
+.hero-card,
+.feature-card,
+.rule-card,
+.contact-card,
+.login-card,
+.dashboard-card,
+.exam-card,
+.recent-activity,
+.statistics-cards,
+.results-statistics,
+.result-table,
+.history-controls,
+.search-box,
+.filter-box,
+.exam-form,
+.assign-container,
+.questions-list,
+.question-item,
+.exam-header,
+.question-section,
+.sidebar-section,
+.palette-section,
+.question-palette,
+.timer-box,
+.progress-bar-container,
+.review-card,
+.review-summary,
+.grade-card,
+.result-card,
+.circular-progress,
+.charts-container,
+.chart-card,
+.report-card,
+.toolbar,
+.sidebar,
+.question-management,
+.modal-content,
+.result-details,
+.stats-card,
+.card,
+.recent-results,
+.quick-stats,
+.search-bar,
+.question-card,
+.modal,
+table,
+thead,
+tbody,
+tr,
+th,
+td {
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+/* Heading Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text);
+  background: transparent;
+}
+
+/* Subtext & Muted Items */
+p, span, li, label, td, th, .date {
+  color: var(--text-muted);
+}
+
+/* Table specific clean background */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border-bottom: 1px solid var(--border) !important;
+}
+
+tr:hover td {
+  background: var(--surface-hover) !important;
+}
+
+/* Form Inputs & Options */
+input, select, textarea {
+  background: rgba(255, 255, 255, 0.03) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--primary-hover) !important;
+  box-shadow: 0 0 15px rgba(99, 102, 241, 0.2) !important;
+}
+
+/* Sidebar navigation links */
+.sidebar-link, .nav-item {
+  color: var(--text-muted) !important;
+}
+.sidebar-link.active, .sidebar-link:hover, .nav-item.active, .nav-item:hover {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: var(--text) !important;
 }

@@ -1,0 +1,140 @@
+.exam-management {
+  padding: 30px;
+  background: var(--background);
+  min-height: 100vh;
+}
+
+.exam-management h1 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff, var(--text-muted));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+th {
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 16px 12px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 16px 12px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+tr:hover td {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.published {
+  color: var(--success);
+  font-weight: 700;
+  padding: 4px 10px;
+  background: rgba(16, 185, 129, 0.1);
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.draft {
+  color: var(--text-light);
+  font-weight: 700;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.edit-btn {
+  background: rgba(245, 158, 11, 0.15) !important;
+  color: var(--warning) !important;
+  border: 1px solid rgba(245, 158, 11, 0.2) !important;
+}
+
+.edit-btn:hover {
+  background: var(--warning) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+.delete-btn {
+  background: rgba(239, 68, 68, 0.15) !important;
+  color: var(--danger) !important;
+  border: 1px solid rgba(239, 68, 68, 0.2) !important;
+}
+
+.delete-btn:hover {
+  background: var(--danger) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+.publish-btn {
+  background: rgba(16, 185, 129, 0.15) !important;
+  color: var(--success) !important;
+  border: 1px solid rgba(16, 185, 129, 0.2) !important;
+}
+
+.publish-btn:hover {
+  background: var(--success) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.unpublish-btn {
+  background: rgba(148, 163, 184, 0.15) !important;
+  color: var(--text-muted) !important;
+  border: 1px solid rgba(148, 163, 184, 0.2) !important;
+}
+
+.unpublish-btn:hover {
+  background: var(--text-muted) !important;
+  color: var(--background) !important;
+  box-shadow: 0 4px 12px rgba(148, 163, 184, 0.3);
+}
+
+.assign-btn {
+  background: rgba(79, 70, 229, 0.15) !important;
+  color: var(--primary-light) !important;
+  border: 1px solid rgba(79, 70, 229, 0.2) !important;
+}
+
+.assign-btn:hover {
+  background: var(--primary) !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.edit-btn,
+.delete-btn,
+.publish-btn,
+.unpublish-btn,
+.assign-btn {
+  padding: 8px 14px;
+  margin: 3px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: var(--transition);
+  font-size: 13px;
+}

@@ -1,0 +1,41 @@
+.student-results {
+  padding: 30px;
+  background: var(--background);
+  min-height: 100vh;
+}
+
+.results-header {
+  margin-bottom: 30px;
+}
+
+.results-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff, var(--text-muted));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+}
+
+.results-header p {
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 35px;
+}
+
+@media (max-width: 768px) {
+  .student-results {
+    padding: 20px;
+  }
+
+  .results-header h1 {
+    font-size: 28px;
+  }
+}

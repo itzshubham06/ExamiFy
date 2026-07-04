@@ -1,0 +1,54 @@
+.statistics-page {
+  background: var(--background);
+  padding: 30px;
+  min-height: 100vh;
+}
+
+/* Header */
+.statistics-header {
+  margin-bottom: 35px;
+}
+
+.statistics-header h1 {
+  font-size: 32px;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff, var(--text-muted));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+}
+
+.statistics-header p {
+  font-size: 15px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* Charts */
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .statistics-page {
+    padding: 20px;
+  }
+
+  .statistics-header h1 {
+    font-size: 28px;
+  }
+
+  .statistics-header p {
+    font-size: 14px;
+  }
+}
